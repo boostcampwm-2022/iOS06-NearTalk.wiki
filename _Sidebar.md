@@ -16,7 +16,7 @@
 <details>
   <summary>회고록</summary>
 
-- S001
+- [S001](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S001---고병학-1주차-회고록)
 - S009
 - [S013](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S013-주차별-회고록)
 - S025
