@@ -20,5 +20,5 @@
 - S009
 - [S013](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S013-주차별-회고록)
 - S025
-- [S046]
+- [S046](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S046-임창묵---Week-1-개인-회고록)
 </details>
