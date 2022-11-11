@@ -18,7 +18,7 @@
 
 - S001
 - S009
-- S013
+- [S013](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S013-주차별-회고록)
 - S025
 - S046
 </details>
