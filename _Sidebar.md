@@ -7,7 +7,7 @@
 
 - [221107_팀 빌딩](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/221107_팀빌딩_회의록)  
 - [221108_프로젝트 명세 작성](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221108_프로젝트_명세_작성)
-- [221109_프로젝트 스터디](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/221109_프로젝트스터디_회의록)
+- [221109_프로젝트 스터디](https://github.com/boostcampwm-2022/iOS6-NearTalk/wiki/221109_프로젝트스터디_회의록)
 - [221109_기능정의서 구체화](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221109_프로젝트스터디_회의록)
 - [221110_기능정의서 구체화](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221110_기능-정의서-구체화)
 - [221111_프로젝트 초기 구성](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221111_프로젝트-초기-구성)
