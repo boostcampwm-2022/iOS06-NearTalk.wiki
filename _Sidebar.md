@@ -16,9 +16,9 @@
 </details>
 
 <details>
-  <summary>회고록</summary>
+  <summary>1주차 회고록</summary>
 
-- [1주차 팀회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/1주차-팀-회고록)
+- [팀회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/1주차-팀-회고록)
 - [S001](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S001---고병학-1주차-회고록)
 - [S009](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S009-김영욱-1주차-회고록)
 - [S013](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S013-주차별-회고록)
