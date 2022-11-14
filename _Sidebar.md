@@ -11,6 +11,7 @@
 - [221109_기능정의서 구체화](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221109_프로젝트스터디_회의록)
 - [221110_기능정의서 구체화](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221110_기능-정의서-구체화)
 - [221111_프로젝트 초기 구성](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221111_프로젝트-초기-구성)
+- [221114_2주차 스프린트 목표](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/2주차-주간-스프린트-회의록)
 </details>
 
 <details>
