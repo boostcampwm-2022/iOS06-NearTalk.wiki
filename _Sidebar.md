@@ -13,6 +13,7 @@
 - [221111_프로젝트 초기 구성](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221111_프로젝트-초기-구성)
 - [221114_2주차 스프린트 목표](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/2주차-주간-스프린트-회의록)
 - [221114_스크럼 회의록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221114_스크럼_회의록)
+- [221115_스크럼 회의록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221115_%EC%8A%A4%ED%81%AC%EB%9F%BC_%ED%9A%8C%EC%9D%98%EB%A1%9D)
 </details>
 
 <details>
