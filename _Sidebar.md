@@ -21,6 +21,9 @@
 </details>
 
 <details>
+  <summary>회고록</summary>
+
+<details>
   <summary>1주차 회고록</summary>
 
 - [팀회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/1주차-팀-회고록)
@@ -41,3 +44,5 @@
 - [S025]()
 - [S046]()
 </details>
+
+<details>
