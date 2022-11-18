@@ -1,0 +1,10 @@
+- **private let VS private lazy var**
+    - 타이밍
+    - 병학- lazy var는 self를 쓰지 않으면 효과가 크지 않다고 생각함
+    - 참고자료
+        - [https://seungchan.tistory.com/entry/Swift-SnapKit에서-lazy-var-와-let](https://seungchan.tistory.com/entry/Swift-SnapKit%EC%97%90%EC%84%9C-lazy-var-%EC%99%80-let)
+        - [https://sunggweon.dev/TIL/swift/lazy_var.html](https://sunggweon.dev/TIL/swift/lazy_var.html)
+        - [https://baked-corn.tistory.com/45](https://baked-corn.tistory.com/45)
+- pod version warning 제거
+    - [https://fomaios.tistory.com/entry/해결법-포함-The-iOS-Simulator-deployment-target-IPHONESDEVELOPMENTTARGET-is-set-to-80but-the-range-of-suppoted-deployment-target-vesions-is-90-to-14499](https://fomaios.tistory.com/entry/%ED%95%B4%EA%B2%B0%EB%B2%95-%ED%8F%AC%ED%95%A8-The-iOS-Simulator-deployment-target-IPHONESDEVELOPMENTTARGET-is-set-to-80but-the-range-of-suppoted-deployment-target-vesions-is-90-to-14499)
+-
