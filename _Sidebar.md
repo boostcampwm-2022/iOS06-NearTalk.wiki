@@ -32,7 +32,7 @@
 </details>
 
 <details>
-  <summary>1주차 회고록</summary>
+  <summary>2주차 회고록</summary>
 
 - [팀회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/2주차-팀-회고록)
 - [S001]()
