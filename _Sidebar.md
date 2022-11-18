@@ -1,6 +1,8 @@
 # Home
 - [Backlogs](https://kobyunghak.notion.site/40cb52e0959a4c42b0b6b2f626fd93e2)
 - [Ground Rules](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/그라운드-룰)
+- [문제상황 & Discussion](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/문제-상황-&-Discussion)
+
 
 <details>
   <summary>회의록</summary>
