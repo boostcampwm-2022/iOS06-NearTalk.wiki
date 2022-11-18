@@ -42,6 +42,6 @@
   - [S009]()
   - [S013]()
   - [S025]()
-  - [S046]()
+  - [S046](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S046-임창묵-Week-2-개인-회고록)
   </details>
 <details>
