@@ -42,7 +42,7 @@
 
   - [팀회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/2주차-팀-회고록)
   - [S001](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S001-고병학-2주차-회고록)
-  - [S009]()
+  - [S009](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S009-김영욱-2주차-회고록)
   - [S013](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221118_2%EC%A3%BC%EC%B0%A8%ED%9A%8C%EA%B3%A0%EB%A1%9D_S013)
   - [S025]()
   - [S046](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S046-임창묵-Week-2-개인-회고록)
