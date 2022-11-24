@@ -22,6 +22,7 @@
 - [221121_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221121_스크럼)
 - [221121_3주차 스프린트 목표](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3주차-주간-스프린트-회의록)
 - [221123_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221123_%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [221124_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221124_%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 <details>
