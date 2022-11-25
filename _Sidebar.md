@@ -6,6 +6,7 @@
 
 <details>
   <summary>회의록</summary>
+
 - [221107_팀 빌딩](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/221107_팀빌딩_회의록)  
 - [221108_프로젝트 명세 작성](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221108_프로젝트_명세_작성)
 - [221109_프로젝트 스터디](https://github.com/boostcampwm-2022/iOS6-NearTalk/wiki/221109_프로젝트스터디_회의록)
@@ -29,6 +30,7 @@
 
   <details>
     <summary>1주차 회고록</summary>
+
   - [팀회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/1주차-팀-회고록)
   - [S001](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S001---고병학-1주차-회고록)
   - [S009](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S009-김영욱-1주차-회고록)
@@ -39,6 +41,7 @@
 
   <details>
     <summary>2주차 회고록</summary>
+
   - [팀회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/2주차-팀-회고록)
   - [S001](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S001-고병학-2주차-회고록)
   - [S009](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S009-김영욱-2주차-회고록)
@@ -49,6 +52,7 @@
 
   <details>
     <summary>3주차 회고록</summary>
+
   - [팀회고록]()
   - [S001]()
   - [S009]()
