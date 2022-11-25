@@ -56,7 +56,7 @@
   - [팀 회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3주차-팀-회고록)
   - [S001]()
   - [S009]()
-  - [S013]()
+  - [S013](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D---S013/_edit)
   - [S025](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8B%A0%EB%8F%99%EC%9D%80-%ED%9A%8C%EA%B3%A0%ED%98%B9)
   - [S046]()
   </details>
