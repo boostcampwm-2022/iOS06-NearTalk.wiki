@@ -53,7 +53,7 @@
   <details>
     <summary>3주차 회고록</summary>
 
-  - [팀 회고록]()
+  - [팀 회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3주차-팀-회고록)
   - [S001]()
   - [S009]()
   - [S013]()
