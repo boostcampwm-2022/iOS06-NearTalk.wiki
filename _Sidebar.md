@@ -57,7 +57,7 @@
     <summary>3주차 회고록</summary>
 
   - [팀 회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3주차-팀-회고록)
-  - [S001]()
+  - [S001](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/S001-고병학-3주차-회고록)
   - [S009]()
   - [S013](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D---S013)
   - [S025](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8B%A0%EB%8F%99%EC%9D%80-%ED%9A%8C%EA%B3%A0%ED%98%B9)
