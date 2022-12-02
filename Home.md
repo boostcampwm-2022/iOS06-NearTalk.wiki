@@ -1,3 +1,4 @@
+# 팀원 소개
 |S001_고병학|S009_김영욱|S013_김준영|S025_신동은|S046_임창묵|
 |:-:|:-:|:-:|:-:|:-:|
 |![](https://avatars.githubusercontent.com/u/41236155?v=4)|![](https://avatars.githubusercontent.com/u/100309352?v=4)|![](https://avatars.githubusercontent.com/u/46563413?v=4)|![](https://avatars.githubusercontent.com/u/55118858?v=4)|![](https://avatars.githubusercontent.com/u/58398099?v=4)|
