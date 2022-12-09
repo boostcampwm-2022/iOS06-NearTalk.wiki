@@ -75,7 +75,7 @@
   <details>
     <summary>5주차 회고록</summary>
 
-  - [팀 회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/4주차-회고록)
+  - [팀 회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/5주차-회고록)
   </details>
 
 <details>
