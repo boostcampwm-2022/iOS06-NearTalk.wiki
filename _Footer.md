@@ -1,1 +1,1 @@
-푸터
+Copyright © 2022 NearTalk
