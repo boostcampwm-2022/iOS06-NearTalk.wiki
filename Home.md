@@ -6,18 +6,18 @@
 
 
 ## 기획 및 디자인
-- [기획]()
-- [주제]()
-- [피그마]()
-- [피그잼]()
-- [기능 정의서]()
+- [기획_작성해야함]()
+- [주제_작성해야함]()
+- [피그마](https://www.figma.com/file/OzRgt5aKu9Bp5eOu1AxX9S/neighbor-chat-ui?node-id=0%3A1&t=HqkxNMYC2OEgAvEp-0)
+- [피그잼](https://www.figma.com/file/cWNCQIOR8RNN2PKUQNPzy7/NearTalk?t=HqkxNMYC2OEgAvEp-0)
+- [기능 정의서_작성해야함]()
 
 ## Team Rull
 - [그라운드 룰]()
-- [git convention]()
-- [프로젝트 구조 및 계획]()
-- [branch, merge 전략]()
-- [코드 스타일 및 컨벤션]()
+- [git convention_작성해야함]()
+- [프로젝트 구조 및 계획_작성해야함]()
+- [branch, merge 전략_작성해야함]()
+- [코드 스타일 및 컨벤션_작성해야함]()
 
 ## 스프린트 회의록 및 데일리 스크럼
 ||월|화|수|목|금|
