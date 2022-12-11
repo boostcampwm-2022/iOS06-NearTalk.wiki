@@ -36,6 +36,7 @@
 
   <details>
     <summary>2주차 회의록</summary>
+
   - [221114_2주차 스프린트 목표](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/2주차-주간-스프린트-회의록)
   - [221114_스크럼 회의록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221114_스크럼_회의록)
   - [221115_스크럼 회의록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221115_%EC%8A%A4%ED%81%AC%EB%9F%BC_%ED%9A%8C%EC%9D%98%EB%A1%9D)
@@ -47,6 +48,7 @@
 
   <details>
     <summary>3주차 회의록</summary>
+
   - [221121_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221121_스크럼)
   - [221121_3주차 스프린트 목표](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3주차-주간-스프린트-회의록)
   - [221122_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221122_스크럼)
@@ -56,12 +58,14 @@
 
   <details>
     <summary>4주차 회의록</summary>
+
   - [221128_4주차 스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221128_스프린트-회의록)
   - [221130_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221130_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)
   </details>
 
   <details>
     <summary>5주차 회의록</summary>
+
   - [221207_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221207_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [221208](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221208_%EC%8A%A4%ED%81%AC%EB%9F%BC)
   </details>
