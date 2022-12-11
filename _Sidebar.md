@@ -1,19 +1,16 @@
 # Home
-
 ## 기획 및 디자인
-- [기획]()
-- [주제]()
-- [피그마]()
-- [피그잼]()
-- [기능 정의서]()
-- [Backlogs](https://kobyunghak.notion.site/40cb52e0959a4c42b0b6b2f626fd93e2)
+- [기획_작성해야함]()
+- [피그마](https://www.figma.com/file/OzRgt5aKu9Bp5eOu1AxX9S/neighbor-chat-ui?node-id=0%3A1&t=HqkxNMYC2OEgAvEp-0)
+- [피그잼](https://www.figma.com/file/cWNCQIOR8RNN2PKUQNPzy7/NearTalk?t=HqkxNMYC2OEgAvEp-0)
+- [Backlogs_노션정리필요](https://kobyunghak.notion.site/40cb52e0959a4c42b0b6b2f626fd93e2)
+- [프로젝트 구조 및 계획_작성해야함]()
 
 ## Team Rull
-- [Ground Rules](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/그라운드-룰)
-- [git convention]()
-- [프로젝트 구조 및 계획]()
-- [branch, merge 전략]()
-- [코드 스타일 및 컨벤션]()
+- [그라운드 룰](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [Git Convention_작성해야함]()
+- [Branch, Merge 전략_작성해야함]()
+- [코드 스타일 및 컨벤션_작성해야함]()
 
 ## 스프린트 회의록 및 데일리 스크럼
 
