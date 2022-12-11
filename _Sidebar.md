@@ -23,30 +23,50 @@
 <details>
   <summary>회의록</summary>
 
-- [221107_팀 빌딩](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/221107_팀빌딩_회의록)  
-- [221108_프로젝트 명세 작성](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221108_프로젝트_명세_작성)
-- [221109_프로젝트 스터디](https://github.com/boostcampwm-2022/iOS6-NearTalk/wiki/221109_프로젝트스터디_회의록)
-- [221109_기능정의서 구체화](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221109_프로젝트스터디_회의록)
-- [221110_기능정의서 구체화](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221110_기능-정의서-구체화)
-- [221111_프로젝트 초기 구성](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221111_프로젝트-초기-구성)
-- [221114_2주차 스프린트 목표](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/2주차-주간-스프린트-회의록)
-- [221114_스크럼 회의록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221114_스크럼_회의록)
-- [221115_스크럼 회의록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221115_%EC%8A%A4%ED%81%AC%EB%9F%BC_%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [221116_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221116_%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [221117_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221117_%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [221118_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221118_스크럼)
-- [221121_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221121_스크럼)
-- [221121_3주차 스프린트 목표](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3주차-주간-스프린트-회의록)
-- [221122_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221122_스크럼)
-- [221123_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221123_%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [221124_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221124_%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [221128_4주차 스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221128_스프린트-회의록)
-- [221130_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221130_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [221207_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221207_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [221208](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221208_%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  <details>
+    <summary>1주차 회의록</summary>
+
+  - [221107_팀 빌딩](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/221107_팀빌딩_회의록)  
+  - [221108_프로젝트 명세 작성](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221108_프로젝트_명세_작성)
+  - [221109_프로젝트 스터디](https://github.com/boostcampwm-2022/iOS6-NearTalk/wiki/221109_프로젝트스터디_회의록)
+  - [221109_기능정의서 구체화](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221109_프로젝트스터디_회의록)
+  - [221110_기능정의서 구체화](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221110_기능-정의서-구체화)
+    
+  </details>
+
+  <details>
+    <summary>2주차 회의록</summary>
+  - [221114_2주차 스프린트 목표](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/2주차-주간-스프린트-회의록)
+  - [221114_스크럼 회의록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221114_스크럼_회의록)
+  - [221115_스크럼 회의록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221115_%EC%8A%A4%ED%81%AC%EB%9F%BC_%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [221116_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221116_%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [221117_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221117_%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [221118_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221118_스크럼)
+
+  </details>
+
+  <details>
+    <summary>3주차 회의록</summary>
+  - [221121_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221121_스크럼)
+  - [221121_3주차 스프린트 목표](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3주차-주간-스프린트-회의록)
+  - [221122_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221122_스크럼)
+  - [221123_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221123_%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [221124_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221124_%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  </details>
+
+  <details>
+    <summary>4주차 회의록</summary>
+  - [221128_4주차 스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221128_스프린트-회의록)
+  - [221130_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221130_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  </details>
+
+  <details>
+    <summary>5주차 회의록</summary>
+  - [221207_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221207_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [221208](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221208_%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  </details>
+
 </details>
-
-
 
 <details>
   <summary>회고록</summary>
