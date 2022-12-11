@@ -1,8 +1,4 @@
 # Home
-- [Backlogs](https://kobyunghak.notion.site/40cb52e0959a4c42b0b6b2f626fd93e2)
-- [Ground Rules](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/그라운드-룰)
-- [문제상황 & Discussion](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/문제-상황-&-Discussion)
-
 
 ## 기획 및 디자인
 - [기획]()
@@ -10,9 +6,10 @@
 - [피그마]()
 - [피그잼]()
 - [기능 정의서]()
+- [Backlogs](https://kobyunghak.notion.site/40cb52e0959a4c42b0b6b2f626fd93e2)
 
 ## Team Rull
-- [그라운드 룰]()
+- [Ground Rules](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/그라운드-룰)
 - [git convention]()
 - [프로젝트 구조 및 계획]()
 - [branch, merge 전략]()
@@ -124,4 +121,4 @@
 
 
 ## Trouble Shooting
-
+- [문제상황 & Discussion](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/문제-상황-&-Discussion)
