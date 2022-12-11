@@ -18,8 +18,7 @@
 - [branch, merge 전략]()
 - [코드 스타일 및 컨벤션]()
 
-## Trouble Shooting
-
+## 스프린트 회의록 및 데일리 스크럼
 
 <details>
   <summary>회의록</summary>
@@ -46,6 +45,8 @@
 - [221207_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221207_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [221208](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221208_%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
+
+
 
 <details>
   <summary>회고록</summary>
@@ -96,3 +97,7 @@
   </details>
 
 <details>
+
+
+## Trouble Shooting
+
