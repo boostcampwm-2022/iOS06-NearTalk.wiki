@@ -22,7 +22,7 @@
 ## 스프린트 회의록 및 데일리 스크럼
 ||월|화|수|목|금|
 |:--:|:--:|:--:|:--:|:--:|:--:|
-|1주차|[팀 빌딩](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/221107_팀빌딩_회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221108_프로젝트_명세_작성)|[스크럼](https://github.com/boostcampwm-2022/iOS6-NearTalk/wiki/221109_프로젝트스터디_회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221109_프로젝트스터디_회의록)|[주간 회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/1주차-팀-회고록)|
+|1주차|[팀 빌딩](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/221107_팀빌딩_회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221108_프로젝트_명세_작성)|[스크럼](https://github.com/boostcampwm-2022/iOS6-NearTalk/wiki/221109_프로젝트스터디_회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221110_기능-정의서-구체화)|[주간 회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/1주차-팀-회고록)|
 |2주차|스프린트|스크럼|스크럼|스크럼|주간 회고|
 |3주차|스프린트|스크럼|스크럼|스크럼|주간 회고|
 |4주차|스프린트|스크럼|스크럼|스크럼|주간 회고|
