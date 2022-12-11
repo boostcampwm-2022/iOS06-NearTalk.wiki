@@ -96,7 +96,7 @@
   - [팀 회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/5주차-회고록)
   </details>
 
-<details>
+</details>
 
 
 ## Trouble Shooting
