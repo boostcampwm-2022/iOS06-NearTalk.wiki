@@ -23,10 +23,10 @@
 ||월|화|수|목|금|
 |:--:|:--:|:--:|:--:|:--:|:--:|
 |1주차|[팀 빌딩](https://github.com/boostcampwm-2022/iOS6-NeighborChat/wiki/221107_팀빌딩_회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221108_프로젝트_명세_작성)|[스크럼](https://github.com/boostcampwm-2022/iOS6-NearTalk/wiki/221109_프로젝트스터디_회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221110_기능-정의서-구체화)|[주간 회고록](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/1주차-팀-회고록)|
-|2주차|스프린트|스크럼|스크럼|스크럼|주간 회고|
-|3주차|스프린트|스크럼|스크럼|스크럼|주간 회고|
-|4주차|스프린트|스크럼|스크럼|스크럼|주간 회고|
-|5주차|스프린트|스크럼|스크럼|스크럼|주간 회고|
-|6주차|스프린트|||||
+|2주차|[스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/2주차-주간-스프린트-회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221114_스크럼_회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221115_%EC%8A%A4%ED%81%AC%EB%9F%BC_%ED%9A%8C%EC%9D%98%EB%A1%9D)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221116_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[주간 회고](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/2주차-팀-회고록)|
+|3주차|[스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3주차-주간-스프린트-회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221122_스크럼)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221123_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221124_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[주간 회고](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3주차-팀-회고록)|
+|4주차|[스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221128_스프린트-회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221129_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221130_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221201_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[주간 회고](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/4주차-회고록)|
+|5주차|[스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221205_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221206_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221207_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221208_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[주간 회고](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/5주차-회고록)|
+|6주차|[스프린트]|[스크럼]|[스크럼]|[스크럼]|[주간 회고]|
 
 ## Trouble Shooting
