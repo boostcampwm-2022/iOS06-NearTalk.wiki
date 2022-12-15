@@ -74,7 +74,7 @@
   - [221212_스프린트]()
   - [221213_스크럼]()
   - [221214_스크럼]()
-  - [221215_스크럼]()
+  - [221215_스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221215_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)
   </details>
 
 </details>
