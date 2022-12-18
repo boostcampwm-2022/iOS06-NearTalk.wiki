@@ -6,7 +6,6 @@
 
 
 ## 기획 및 디자인
-- [기획 _작성해야함]()
 - [피그마](https://www.figma.com/file/OzRgt5aKu9Bp5eOu1AxX9S/neighbor-chat-ui?node-id=0%3A1&t=HqkxNMYC2OEgAvEp-0)
 - [피그잼](https://www.figma.com/file/cWNCQIOR8RNN2PKUQNPzy7/NearTalk?t=HqkxNMYC2OEgAvEp-0)
 - [Backlogs](https://kobyunghak.notion.site/40cb52e0959a4c42b0b6b2f626fd93e2)
