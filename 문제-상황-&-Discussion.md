@@ -7,4 +7,3 @@
         - [https://baked-corn.tistory.com/45](https://baked-corn.tistory.com/45)
 - pod version warning 제거
     - [https://fomaios.tistory.com/entry/해결법-포함-The-iOS-Simulator-deployment-target-IPHONESDEVELOPMENTTARGET-is-set-to-80but-the-range-of-suppoted-deployment-target-vesions-is-90-to-14499](https://fomaios.tistory.com/entry/%ED%95%B4%EA%B2%B0%EB%B2%95-%ED%8F%AC%ED%95%A8-The-iOS-Simulator-deployment-target-IPHONESDEVELOPMENTTARGET-is-set-to-80but-the-range-of-suppoted-deployment-target-vesions-is-90-to-14499)
-- [접근 허용한 사진만 가져오기](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EC%A0%91%EA%B7%BC-%ED%97%88%EC%9A%A9%ED%95%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EB%8A%94-%EB%B0%A9%EB%B2%95)
