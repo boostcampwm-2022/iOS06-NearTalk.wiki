@@ -7,5 +7,3 @@
         - [https://baked-corn.tistory.com/45](https://baked-corn.tistory.com/45)
 - pod version warning 제거
     - [https://fomaios.tistory.com/entry/해결법-포함-The-iOS-Simulator-deployment-target-IPHONESDEVELOPMENTTARGET-is-set-to-80but-the-range-of-suppoted-deployment-target-vesions-is-90-to-14499](https://fomaios.tistory.com/entry/%ED%95%B4%EA%B2%B0%EB%B2%95-%ED%8F%AC%ED%95%A8-The-iOS-Simulator-deployment-target-IPHONESDEVELOPMENTTARGET-is-set-to-80but-the-range-of-suppoted-deployment-target-vesions-is-90-to-14499)
-- [Firebase 로그아웃 시 Crash 이슈]()
-- [Firebase 회원 탈퇴 실패하는 이슈](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/Firebase-%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4-%EC%8B%A4%ED%8C%A8-%EC%9D%B4%EC%8A%88)
