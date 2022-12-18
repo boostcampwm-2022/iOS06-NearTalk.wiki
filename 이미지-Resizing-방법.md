@@ -5,6 +5,10 @@
 # 해결 방법
 - 이미지의 크기를 최대 320x320로 제한
 - 픽셀 당 비트 수(1/n) 보다는 이미지의 크기를 줄이는 것이 (1/wh ~ 1/n^2) 더 큰 효과를 보인다고 예상.
+- jpeg 압축률 증가
+
+# 결론
+- jpeg 압축률을 높이는 편이 이미지 용량 감소에 큰 도움이 되었음
 
 ## UIGraphicsBeginImageContextWithOptions
 func UIGraphicsBeginImageContextWithOptions(
