@@ -7,3 +7,7 @@
         - [https://baked-corn.tistory.com/45](https://baked-corn.tistory.com/45)
 - pod version warning 제거
     - [https://fomaios.tistory.com/entry/해결법-포함-The-iOS-Simulator-deployment-target-IPHONESDEVELOPMENTTARGET-is-set-to-80but-the-range-of-suppoted-deployment-target-vesions-is-90-to-14499](https://fomaios.tistory.com/entry/%ED%95%B4%EA%B2%B0%EB%B2%95-%ED%8F%AC%ED%95%A8-The-iOS-Simulator-deployment-target-IPHONESDEVELOPMENTTARGET-is-set-to-80but-the-range-of-suppoted-deployment-target-vesions-is-90-to-14499)
+- Firebase 로그아웃 시 SIGABRT Crash 문제
+    - 원인: Firebase Authenticate 자체의 문제로 판명. (10.2.0)
+    - 해결: Firebase 버전을 10.3.0으로 업데이트.
+    - 참조: https://github.com/invertase/react-native-firebase/issues/6725
