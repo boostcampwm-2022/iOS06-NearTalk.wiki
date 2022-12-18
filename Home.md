@@ -35,3 +35,4 @@
 - [접근 허용한 사진만 가져오기](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EC%A0%91%EA%B7%BC-%ED%97%88%EC%9A%A9%ED%95%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EB%8A%94-%EB%B0%A9%EB%B2%95)
 - [이미지 용량 압축 방법](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-Resizing-%EB%B0%A9%EB%B2%95)
 - [채팅 목록 실시간 동기화](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EC%B1%84%ED%8C%85-%EB%AA%A9%EB%A1%9D-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%8F%99%EA%B8%B0%ED%99%94)
+- [MVVM에서-지도-View의-이벤트를-어떻게-비동기로-처리할-수-있을까?](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/MVVM에서-지도-View의-이벤트를-어떻게-비동기로-처리할-수-있을까%3F)
