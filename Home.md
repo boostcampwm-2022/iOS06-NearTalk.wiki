@@ -26,6 +26,8 @@
 
 ## Trouble Shooting
 - [DM 수신 시 채팅방 목록이 실시간 업데이트 안 되는 현상](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/DM-%EC%88%98%EC%8B%A0-%EC%8B%9C-%EC%B1%84%ED%8C%85%EB%B0%A9-%EB%AA%A9%EB%A1%9D%EC%9D%B4-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%95%88-%EB%90%98%EB%8A%94-%ED%98%84%EC%83%81)
+- [Firebase 로그아웃 시 Crash 이슈](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/Firebase-%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83-%EC%8B%9C-Crash)
+- [Firebase 회원 탈퇴 실패하는 이슈](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/Firebase-%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4-%EC%8B%A4%ED%8C%A8-%EC%9D%B4%EC%8A%88)
 
 ## 문제상황 & Discussion
 
