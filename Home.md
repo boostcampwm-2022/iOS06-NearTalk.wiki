@@ -27,7 +27,7 @@
 ## Trouble Shooting
 
 
-## Discussion
+## 문제상황 & Discussion
 
 
 ## 기술적 도전
