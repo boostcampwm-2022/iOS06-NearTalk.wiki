@@ -7,4 +7,4 @@
         - [https://baked-corn.tistory.com/45](https://baked-corn.tistory.com/45)
 - pod version warning 제거
     - [https://fomaios.tistory.com/entry/해결법-포함-The-iOS-Simulator-deployment-target-IPHONESDEVELOPMENTTARGET-is-set-to-80but-the-range-of-suppoted-deployment-target-vesions-is-90-to-14499](https://fomaios.tistory.com/entry/%ED%95%B4%EA%B2%B0%EB%B2%95-%ED%8F%AC%ED%95%A8-The-iOS-Simulator-deployment-target-IPHONESDEVELOPMENTTARGET-is-set-to-80but-the-range-of-suppoted-deployment-target-vesions-is-90-to-14499)
--
+- 접근 허용한 사진만 가져오기
