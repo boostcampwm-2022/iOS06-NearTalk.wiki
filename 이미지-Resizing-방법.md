@@ -67,8 +67,24 @@ targetSize = CGSize(width: 320, height: 320)
 ## jpeg 압축률
 UIGraphicsBeginImageContextWithOptions, PHImageRequest로 Resize한 이미지를 더 압축 시킨 방법을 찾아본 결과, UIImage.jpegData(compressionQuality:)를 통해 더 압축할 수 있었다.
 
-PHImageRequest: 113 KB
-jpegData(compressionQaulity: 0.5): 7 KB
+<table>
+<tr>
+<td>PHImageRequest</td>
+<td>jpegData(compressionQuality: 0.5)</td>
+</tr>
+<tr>
+<td>113 KB</td>
+<td>7 KB</td>
+</tr>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/46563413/208293956-e5fba654-d20f-42fe-9ded-67403bac12fd.jpg" />
+</td>
+<td>
+<img src="https://user-images.githubusercontent.com/46563413/208293963-76bd2c2a-71ab-4623-a244-5e668b4fa435.jpg" />
+</td>
+</tr>
+</table>
 
 - PHImageRequestOptions.deliveryMode = .fastFormat으로 저품질, 저용량으로 사진을 가져올수 있지만, 시뮬레이터 기준으로 사진을 불러오는데 에러가 발생하였다.
 에러코드의 rawValue는 3303로 발생 원인은 아직 알 수 없었다.
