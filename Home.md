@@ -12,7 +12,7 @@
 - [Backlogs _노션정리](https://kobyunghak.notion.site/40cb52e0959a4c42b0b6b2f626fd93e2)
 - [프로젝트 구조 및 계획 _작성해야함]()
 
-## Team Rull
+## Team Rule
 - [그라운드 룰](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [Git Convention _작성해야함]()
 - [Branch, Merge 전략 _작성해야함]()
@@ -27,7 +27,7 @@
 |3주차|[스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3주차-주간-스프린트-회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221122_스크럼)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221123_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221124_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[주간 회고](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/3주차-팀-회고록)|
 |4주차|[스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221128_스프린트-회의록)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221129_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221130_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221201_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[주간 회고](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/4주차-회고록)|
 |5주차|[스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221205_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221206_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/221207_%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D)|[스크럼](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221208_%EC%8A%A4%ED%81%AC%EB%9F%BC)|[주간 회고](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/5주차-회고록)|
-|6주차|[스프린트]()|[스크럼]()|[스크럼]()|[스크럼]()|[주간 회고]()|
+|6주차|[스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221212_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EA%B3%A0)|[스크럼]()|[스크럼]()|[스크럼]()|[주간 회고]()|
 
 ## Trouble Shooting
 - [문제상황 & Discussion](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/문제-상황-&-Discussion)
