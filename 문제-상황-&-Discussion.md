@@ -11,3 +11,4 @@
     - 원인: Firebase Authenticate 자체의 문제로 판명. (10.2.0)
     - 해결: Firebase 버전을 10.3.0으로 업데이트.
     - 참조: https://github.com/invertase/react-native-firebase/issues/6725
+- [Firebase 회원 탈퇴 실패하는 이슈](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/Firebase-%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4-%EC%8B%A4%ED%8C%A8-%EC%9D%B4%EC%8A%88)
