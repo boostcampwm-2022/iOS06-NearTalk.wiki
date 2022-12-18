@@ -33,4 +33,4 @@
 - [문제상황 & Discussion](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/문제-상황-&-Discussion)
 
 ## 기술적 도전
-- [기술적 도전]()
+- [기술적 도전](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84)
