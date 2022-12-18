@@ -30,6 +30,7 @@
 |6주차|[스프린트]()|[스크럼]()|[스크럼]()|[스크럼]()|[주간 회고]()|
 
 ## Trouble Shooting
+- [문제상황 & Discussion](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/문제-상황-&-Discussion)
 
 ## 기술적 도전
 - [접근 허용한 사진만 가져오기](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EC%A0%91%EA%B7%BC-%ED%97%88%EC%9A%A9%ED%95%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EB%8A%94-%EB%B0%A9%EB%B2%95)
