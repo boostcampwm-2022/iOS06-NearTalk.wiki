@@ -25,7 +25,7 @@
 |6주차|[스프린트](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/20221212_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EA%B3%A0)|[스크럼]()|[스크럼]()|[스크럼]()|[주간 회고]()|
 
 ## Trouble Shooting
-
+- [DM 수신 시 채팅방 목록이 실시간 업데이트 안 되는 현상](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/DM-%EC%88%98%EC%8B%A0-%EC%8B%9C-%EC%B1%84%ED%8C%85%EB%B0%A9-%EB%AA%A9%EB%A1%9D%EC%9D%B4-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%95%88-%EB%90%98%EB%8A%94-%ED%98%84%EC%83%81)
 
 ## 문제상황 & Discussion
 
@@ -33,4 +33,4 @@
 ## 기술적 도전
 - [접근 허용한 사진만 가져오기](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EC%A0%91%EA%B7%BC-%ED%97%88%EC%9A%A9%ED%95%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B0%80%EC%A0%B8%EC%98%A4%EB%8A%94-%EB%B0%A9%EB%B2%95)
 - [이미지 용량 압축 방법](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EC%9D%B4%EB%AF%B8%EC%A7%80-Resizing-%EB%B0%A9%EB%B2%95)
-- [채팅 목록 실시간 동기화] (https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EC%B1%84%ED%8C%85-%EB%AA%A9%EB%A1%9D-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%8F%99%EA%B8%B0%ED%99%94)
+- [채팅 목록 실시간 동기화](https://github.com/boostcampwm-2022/iOS06-NearTalk/wiki/%EC%B1%84%ED%8C%85-%EB%AA%A9%EB%A1%9D-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%8F%99%EA%B8%B0%ED%99%94)
